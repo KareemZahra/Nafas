@@ -43,6 +43,8 @@ INSTALLED_APPS = [
     'accounts',
     'appointments',
     'payments',
+    'notifications',
+    'core',
 ]
 
 MIDDLEWARE = [
